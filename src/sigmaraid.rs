@@ -1,6 +1,6 @@
 //! SigmaRAID - RAID Manager
 //!
-//! Inspired by Linux mdadm, this module provides comprehensive RAID array
+//! SigmaOS-native component
 //! management including RAID levels 0, 1, 5, 6, 10, and array monitoring.
 
 

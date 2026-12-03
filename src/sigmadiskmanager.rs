@@ -1,6 +1,6 @@
 //! SigmaDiskManager - Disk Management System
 //!
-//! Provides comprehensive disk management inspired by Linux disk utilities.
+//! Provides comprehensive disk management SigmaOS-native component
 //! Supports disk discovery, partitioning, and storage device control.
 
 

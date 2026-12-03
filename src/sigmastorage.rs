@@ -1,9 +1,9 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (c) 2026 SigmaOS Contributors
 
 //! SigmaStorage - Storage Manager
 //!
-//! SigmaStorage provides storage management functionality for SigmaOS, inspired by LVM/parted from Linux.
+//! SigmaStorage provides storage management functionality for SigmaOS, SigmaOS-native component
 
 extern crate alloc;
 
