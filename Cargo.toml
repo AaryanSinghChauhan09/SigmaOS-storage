@@ -3,7 +3,6 @@ name = "sigmaos_storage"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS storage component"
 description = "SigmaOS storage model: block devices, volumes, partitions, snapshots, I/O scheduling"
 
 [lib]
