@@ -3,7 +3,6 @@
 //! Provides comprehensive disk management SigmaOS-native component
 //! Supports disk discovery, partitioning, and storage device control.
 
-
 extern crate alloc;
 
 use alloc::{
@@ -152,7 +151,11 @@ pub fn init_sigmadiskmanager() {
 }
 
 pub fn get_sigmadiskmanager() -> MutexGuard<'static, SigmaDiskManager> {
-    SIGMADISKMANAGER_INSTANCE.get().expect("SigmaDiskManager not initialized").lock().expect("lock poisoned")
+    SIGMADISKMANAGER_INSTANCE
+        .get()
+        .expect("SigmaDiskManager not initialized")
+        .lock()
+        .expect("lock poisoned")
 }
 
 pub fn get_sigmadiskmanager_mut() -> MutexGuard<'static, SigmaDiskManager> {

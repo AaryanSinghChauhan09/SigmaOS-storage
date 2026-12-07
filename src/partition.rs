@@ -24,8 +24,12 @@ pub struct PartitionTable {
 }
 
 impl PartitionTable {
-    pub fn new() -> Self { Self::default() }
-    pub fn add_partition(&mut self, p: Partition) { self.partitions.push(p); }
+    pub fn new() -> Self {
+        Self::default()
+    }
+    pub fn add_partition(&mut self, p: Partition) {
+        self.partitions.push(p);
+    }
 }
 
 #[cfg(test)]
@@ -35,7 +39,12 @@ mod tests {
     #[test]
     fn partition_table() {
         let mut pt = PartitionTable::new();
-        pt.add_partition(Partition { number: 1, start: 2048, size: 100_000, fs_type: "ext4".into() });
+        pt.add_partition(Partition {
+            number: 1,
+            start: 2048,
+            size: 100_000,
+            fs_type: "ext4".into(),
+        });
         assert_eq!(pt.partitions.len(), 1);
     }
 }

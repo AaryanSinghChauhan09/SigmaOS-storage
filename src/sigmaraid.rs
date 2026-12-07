@@ -3,7 +3,6 @@
 //! SigmaOS-native component
 //! management including RAID levels 0, 1, 5, 6, 10, and array monitoring.
 
-
 extern crate alloc;
 use alloc::collections::BTreeMap;
 use alloc::string::String;

@@ -13,8 +13,12 @@ pub struct IoScheduler {
 }
 
 impl IoScheduler {
-    pub fn new() -> Self { Self::default() }
-    pub fn submit(&mut self, req: IoRequest) { self.queue.push(req); }
+    pub fn new() -> Self {
+        Self::default()
+    }
+    pub fn submit(&mut self, req: IoRequest) {
+        self.queue.push(req);
+    }
 }
 
 #[cfg(test)]
@@ -24,7 +28,11 @@ mod tests {
     #[test]
     fn io_scheduler() {
         let mut s = IoScheduler::new();
-        s.submit(IoRequest { offset: 0, len: 512, op: crate::block::BlockOp::Read });
+        s.submit(IoRequest {
+            offset: 0,
+            len: 512,
+            op: crate::block::BlockOp::Read,
+        });
         assert_eq!(s.queue.len(), 1);
     }
 }

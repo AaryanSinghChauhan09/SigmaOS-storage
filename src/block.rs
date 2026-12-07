@@ -1,7 +1,11 @@
 //! Block device model.
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
-pub enum BlockOp { Read, Write, Flush }
+pub enum BlockOp {
+    Read,
+    Write,
+    Flush,
+}
 
 #[derive(Debug, Clone)]
 pub struct BlockDevice {
@@ -20,7 +24,11 @@ pub struct BlockResult {
 
 impl BlockDevice {
     pub fn new(name: String, size: u64, block_size: u32) -> Self {
-        Self { name, size, block_size }
+        Self {
+            name,
+            size,
+            block_size,
+        }
     }
 }
 
