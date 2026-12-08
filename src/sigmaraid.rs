@@ -656,7 +656,7 @@ mod tests {
 
     #[test]
     fn test_global_instance() {
-        let _guard = GLOBAL_TEST_LOCK.lock().unwrap();
+        let _guard = GLOBAL_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         init_sigmaraid();
 
         assert!(get_sigmaraid().is_some());
@@ -670,7 +670,7 @@ mod tests {
 
     #[test]
     fn test_convenience_create_array() {
-        let _guard = GLOBAL_TEST_LOCK.lock().unwrap();
+        let _guard = GLOBAL_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         init_sigmaraid();
 
         let array = RAIDArray::new(
@@ -688,7 +688,7 @@ mod tests {
 
     #[test]
     fn test_convenience_activate_array() {
-        let _guard = GLOBAL_TEST_LOCK.lock().unwrap();
+        let _guard = GLOBAL_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         init_sigmaraid();
 
         let array = RAIDArray::new(
