@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-storage — storage model.
 //!
 //! Models block devices, volume management, partition tables,
