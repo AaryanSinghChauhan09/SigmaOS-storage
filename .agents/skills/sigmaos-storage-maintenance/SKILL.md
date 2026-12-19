@@ -1,6 +1,6 @@
 ---
 name: sigmaos-storage-maintenance
-description: Maintain SigmaOS-storage (system): Storage component for SigmaOS
+description: "Maintain SigmaOS-storage (system): Storage component for SigmaOS"
 ---
 
 # SigmaOS-storage Maintenance & Parity Skill
