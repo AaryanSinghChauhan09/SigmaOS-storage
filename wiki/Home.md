@@ -4,7 +4,7 @@ Storage component for SigmaOS
 
 ## Overview
 
-`SigmaOS-storage` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-storage` — Models block devices, volume management, partition tables,. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
