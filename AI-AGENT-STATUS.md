@@ -7,11 +7,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-storage
-- **Description:** Storage component for SigmaOS
+- **Description:** Models block devices, volume management, partition tables,
 - **Implementation:** Rust — 9 source file(s), ~1626 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 2
-- **Last commit:** docs: refresh STATUS.md what's-next + skill maturity + generated snapshots (2026-12-21)
+- **Last commit:** docs: sync skills/ mirror + STATUS.md status fields from registry (2026-12-21)
 - **Working tree:** 1 uncommitted change(s)
 
 ## Connection status

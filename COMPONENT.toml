@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-storage"
-description = "Storage component for SigmaOS"
+description = "Models block devices, volume management, partition tables,"
 version = "0.1.0"
 tier = 1
 
