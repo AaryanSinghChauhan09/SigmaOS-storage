@@ -1,6 +1,6 @@
 # SigmaOS-storage Component Wiki
 
-Storage component for SigmaOS
+Models block devices, volume management, partition tables,
 
 ## Component contract
 
