@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Storage component for SigmaOS
+- **Description:** Models block devices, volume management, partition tables,
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-storage` · Version `0.1.0` · Kind `common_lib` · Category `Developer Tools`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** Yes

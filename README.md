@@ -1,6 +1,6 @@
 # SigmaOS-storage
 
-- **Description:** Storage component for SigmaOS
+- **Description:** Models block devices, volume management, partition tables,
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 9 source file(s), ~1626 non-empty LOC
 - **Tests:** none detected
