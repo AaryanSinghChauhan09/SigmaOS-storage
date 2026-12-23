@@ -9,7 +9,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-storage
 - **Description:** Models block devices, volume management, partition tables,
 - **Implementation:** Rust — 9 source file(s), ~1626 LOC + 1 shell script(s), ~78 LOC
-- **Language:** rust · **Maturity:** implemented
+- **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 2
 - **Last commit:** docs: sync component contract and agent status (2026-12-22)
 - **Working tree:** 1 uncommitted change(s)
@@ -21,11 +21,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** —
-- **Depends on:** —
+- **Depends on:** SigmaOS-system
 
 ## What's next
 
-- **Declared maturity:** `implemented`
+- **Declared maturity:** `Implemented`
 - Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
