@@ -1,6 +1,7 @@
 [component]
 name = "SigmaOS-storage"
 description = "Models block devices, volume management, partition tables,"
+license = "GPL-3.0-or-later"
 version = "0.1.0"
 tier = 1
 
