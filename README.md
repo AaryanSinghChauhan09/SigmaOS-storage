@@ -1,9 +1,10 @@
 # SigmaOS-storage
 
 - **Description:** Models block devices, volume management, partition tables,
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 9 source file(s), ~1626 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
+- **Depends on:** `SigmaOS-system`
 
 ## Quick start
 
@@ -44,3 +45,7 @@ rather than hand-editing._
 - [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
 - [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+
+## Depends on
+
+- [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system) — declared dependency
