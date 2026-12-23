@@ -20,8 +20,8 @@ Use this skill whenever modifying `SigmaOS-storage` code, tests, manifests, or d
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "sigmastorage", "sigmadiskmanager" |
-| **Depends on** | None declared |
+| **Provides** | None declared |
+| **Depends on** | "SigmaOS-system" |
 
 ## 2. Current Status
 
