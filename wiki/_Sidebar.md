@@ -1,6 +1,7 @@
 ## SigmaOS-storage
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-storage — Development Plan
 - [storage_Wiki](storage_Wiki.md) — SigmaOS-storage Component Wiki
 
 ## Fleet
